@@ -1,0 +1,11 @@
+{
+  "name": "gurkha-kitchen-template-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static restaurant demo rebuild for Gurkha Kitchen Nottingham using a GoHighLevel-style template layout.",
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html dist/index.html",
+    "start": "python3 -m http.server 5173"
+  },
+  "devDependencies": {}
+}
